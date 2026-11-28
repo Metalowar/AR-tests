@@ -2,9 +2,11 @@
   "name": "ar-tests",
   "private": true,
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test --headed --ui"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1"
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^24.19.4",
+    "dotenv": "^18.0.10"
   }
 }
