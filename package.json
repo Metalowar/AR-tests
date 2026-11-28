@@ -2,7 +2,8 @@
   "name": "ar-tests",
   "private": true,
   "scripts": {
-    "test": "playwright test --headed --ui"
+    "test": "playwright test --project=auth --project=chromium",
+    "test:api": "playwright test --project=api"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
