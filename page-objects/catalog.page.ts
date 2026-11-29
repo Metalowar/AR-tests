@@ -25,10 +25,6 @@ export class CatalogPage {
     });
   }
 
-  async clickProduct(productName: string): Promise<void> {
-    await this.productCard(productName).locator('[data-test="inventory-item-name"]').click();
-  }
-
   async clickAddToCart(productName: string): Promise<void> {
     await this.productCard(productName)
       .getByRole('button', { name: 'Add to cart', exact: true })
@@ -37,10 +33,6 @@ export class CatalogPage {
 
   removeButton(productName: string): Locator {
     return this.productCard(productName).getByRole('button', { name: 'Remove', exact: true });
-  }
-
-  async clickRemove(productName: string): Promise<void> {
-    await this.removeButton(productName).click();
   }
 
   async clickCart(): Promise<void> {

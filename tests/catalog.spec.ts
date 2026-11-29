@@ -10,6 +10,8 @@ test('shows all catalog products', async ({ page }) => {
   const catalog = new CatalogPage(page);
 
   await expect(catalog.productCards.first()).toBeVisible();
+  const productsLength = await catalog.productCards.count();
+  await expect(productsLength).toBeGreaterThan(1);
   await expect(catalog.productCards.filter({ visible: false })).toHaveCount(0);
 });
 
