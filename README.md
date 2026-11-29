@@ -16,8 +16,8 @@ npx playwright install chromium
 Для UI-тестів створіть `.env` у корені з публічними обліковими даними SauceDemo або задайте `LOGIN` і `PASSWORD` у середовищі.
 
 ```dotenv
-LOGIN=standard_user
-PASSWORD=secret_sauce
+LOGIN=
+PASSWORD=
 ```
 
 | Що запустити | Команда |
